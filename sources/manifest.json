@@ -1,0 +1,46 @@
+{
+    "sources":  [
+                    {
+                        "key":  "fish",
+                        "name":  "fish_music",
+                        "file":  "fish.js",
+                        "hash":  "a711e152c4f28c32",
+                        "version":  "1.9.0"
+                    },
+                    {
+                        "key":  "xinghai",
+                        "name":  "星海音乐源",
+                        "file":  "xinghai.js",
+                        "hash":  "32354bd9c539e15c",
+                        "version":  "v3.2.23"
+                    },
+                    {
+                        "key":  "doubao",
+                        "name":  "豆包定制[聚合音源]",
+                        "file":  "doubao.js",
+                        "hash":  "c630fa29c6f7f1b7",
+                        "version":  "11.11 接口满编版"
+                    },
+                    {
+                        "key":  "xinglan",
+                        "name":  "星澜聚合音源 (StellarWave)",
+                        "file":  "xinglan.js",
+                        "hash":  "d186346cec8f813d",
+                        "version":  "v4.0.2"
+                    },
+                    {
+                        "key":  "jiexiang",
+                        "name":  "杰翔聚合音源",
+                        "file":  "jiexiang.js",
+                        "hash":  "a4f25710ea8c993e",
+                        "version":  "2.3.0"
+                    },
+                    {
+                        "key":  "helloworld",
+                        "name":  "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+                        "file":  "helloworld.js",
+                        "hash":  "12d7a289647b4f4f",
+                        "version":  "260925"
+                    }
+                ]
+}

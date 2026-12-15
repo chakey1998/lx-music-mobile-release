@@ -1,0 +1,30 @@
+[
+  {
+    "key": "fish",
+    "file": "fish.js",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js"
+  },
+  {
+    "key": "xinghai",
+    "file": "xinghai.js"
+  },
+  {
+    "key": "doubao",
+    "file": "doubao.js"
+  },
+  {
+    "key": "xinglan",
+    "file": "xinglan.js",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js"
+  },
+  {
+    "key": "jiexiang",
+    "file": "jiexiang.js",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js"
+  },
+  {
+    "key": "helloworld",
+    "file": "helloworld.js",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/helloworld/latest.js"
+  }
+]
