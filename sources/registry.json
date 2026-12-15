@@ -2,7 +2,7 @@
   {
     "key": "fish",
     "file": "fish.js",
-    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js"
+    "upstream": "https://m-api.ceseet.me/script"
   },
   {
     "key": "xinghai",
