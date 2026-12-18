@@ -36,7 +36,15 @@
         "file":  "xingchen.js"
     },
     {
-        "key":  "yezi",
-        "file":  "yezi.js"
+        "key":  "huibi",
+        "file":  "huibi.js"
+    },
+    {
+        "key":  "qixian",
+        "file":  "qixian.js"
+    },
+    {
+        "key":  "anni",
+        "file":  "anni.js"
     }
 ]
