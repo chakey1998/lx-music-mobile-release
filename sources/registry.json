@@ -23,11 +23,6 @@
         "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js"
     },
     {
-        "key":  "helloworld",
-        "file":  "helloworld.js",
-        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/helloworld/latest.js"
-    },
-    {
         "key":  "yuzhou",
         "file":  "yuzhou.js"
     },
@@ -42,9 +37,5 @@
     {
         "key":  "qixian",
         "file":  "qixian.js"
-    },
-    {
-        "key":  "anni",
-        "file":  "anni.js"
     }
 ]
