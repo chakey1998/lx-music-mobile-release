@@ -1,10 +1,5 @@
 [
     {
-        "key":  "fish",
-        "file":  "fish.js",
-        "upstream":  "https://m-api.ceseet.me/script"
-    },
-    {
         "key":  "xinghai",
         "file":  "xinghai.js"
     },
@@ -37,5 +32,10 @@
     {
         "key":  "qixian",
         "file":  "qixian.js"
+    },
+    {
+        "key":  "fish",
+        "file":  "fish.js",
+        "upstream":  "https://m-api.ceseet.me/script"
     }
 ]
