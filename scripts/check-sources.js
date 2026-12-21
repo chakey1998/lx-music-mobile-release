@@ -269,7 +269,7 @@ async function runSourceCheck(sourceItem, testSongs) {
     return Object.fromEntries(PLATFORMS.map(p => [p.id, `❌ 初始化失败`]))
   }
 
-  const sourcesMeta = initData.info?.sources || {}
+  const sourcesMeta = initData.sources || initData.info?.sources || {}
   const results = {}
 
   for (const p of PLATFORMS) {
