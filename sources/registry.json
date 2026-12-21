@@ -1,7 +1,8 @@
 [
     {
         "key":  "doubao",
-        "file":  "doubao.js"
+        "file":  "doubao.js",
+        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/doubao/latest.js"
     },
     {
         "key":  "xinglan",
