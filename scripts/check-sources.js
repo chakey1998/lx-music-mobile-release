@@ -346,6 +346,7 @@ async function main() {
   if (process.env.GITHUB_STEP_SUMMARY) {
     fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n', 'utf8')
   }
+  process.exit(0)
 }
 
 main().catch(err => {
