@@ -1,9 +1,5 @@
 [
     {
-        "key":  "xinghai",
-        "file":  "xinghai.js"
-    },
-    {
         "key":  "doubao",
         "file":  "doubao.js"
     },
@@ -11,11 +7,6 @@
         "key":  "xinglan",
         "file":  "xinglan.js",
         "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js"
-    },
-    {
-        "key":  "jiexiang",
-        "file":  "jiexiang.js",
-        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js"
     },
     {
         "key":  "yuzhou",
@@ -26,10 +17,6 @@
         "file":  "xingchen.js"
     },
     {
-        "key":  "huibi",
-        "file":  "huibi.js"
-    },
-    {
         "key":  "qixian",
         "file":  "qixian.js"
     },
@@ -37,5 +24,14 @@
         "key":  "fish",
         "file":  "fish.js",
         "upstream":  "https://m-api.ceseet.me/script"
+    },
+    {
+        "key":  "xinghai",
+        "file":  "xinghai.js"
+    },
+    {
+        "key":  "jiexiang",
+        "file":  "jiexiang.js",
+        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js"
     }
 ]

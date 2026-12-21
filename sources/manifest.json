@@ -1,67 +1,60 @@
 {
-  "sources": [
-    {
-      "key": "xinghai",
-      "file": "xinghai.js",
-      "name": "星海音乐源",
-      "version": "v3.2.23",
-      "hash": "32354bd9c539e15c"
-    },
-    {
-      "key": "doubao",
-      "file": "doubao.js",
-      "name": "豆包定制[聚合音源]",
-      "version": "11.11 接口满编版",
-      "hash": "c630fa29c6f7f1b7"
-    },
-    {
-      "key": "xinglan",
-      "file": "xinglan.js",
-      "name": "星澜聚合音源 (StellarWave)",
-      "version": "v4.0.2",
-      "hash": "d186346cec8f813d"
-    },
-    {
-      "key": "jiexiang",
-      "file": "jiexiang.js",
-      "name": "杰翔聚合音源",
-      "version": "2.4.8",
-      "hash": "088bb5d6daf0b416"
-    },
-    {
-      "key": "yuzhou",
-      "file": "yuzhou.js",
-      "name": "宇宙音源",
-      "version": "1.0.3",
-      "hash": "6361ffca64b5b427"
-    },
-    {
-      "key": "xingchen",
-      "file": "xingchen.js",
-      "name": "星尘音乐源",
-      "version": "1.1.0",
-      "hash": "ec53e8e43c8a1c01"
-    },
-    {
-      "key": "huibi",
-      "file": "huibi.js",
-      "name": "回避聚合 (HuiBi Aggregate)",
-      "version": "0.0.1",
-      "hash": "9c35f66bf39c6b66"
-    },
-    {
-      "key": "qixian",
-      "file": "qixian.js",
-      "name": "栖弦Dev1.1.2蛊",
-      "version": "橘子·最后更新·2026-11-19",
-      "hash": "42c54cfcee9519e5"
-    },
-    {
-      "key": "fish",
-      "file": "fish.js",
-      "name": "fish_music",
-      "version": "1.10.0",
-      "hash": "33c2a263934bf915"
-    }
-  ]
+    "sources":  [
+                    {
+                        "key":  "doubao",
+                        "file":  "doubao.js",
+                        "name":  "豆包定制[聚合音源]",
+                        "version":  "11.11 接口满编版",
+                        "hash":  "c630fa29c6f7f1b7"
+                    },
+                    {
+                        "key":  "xinglan",
+                        "file":  "xinglan.js",
+                        "name":  "星澜聚合音源 (StellarWave)",
+                        "version":  "v4.0.2",
+                        "hash":  "d186346cec8f813d"
+                    },
+                    {
+                        "key":  "yuzhou",
+                        "file":  "yuzhou.js",
+                        "name":  "宇宙音源",
+                        "version":  "1.0.3",
+                        "hash":  "c70be899dd537e28"
+                    },
+                    {
+                        "key":  "xingchen",
+                        "file":  "xingchen.js",
+                        "name":  "星尘音乐源",
+                        "version":  "1.1.0",
+                        "hash":  "ec53e8e43c8a1c01"
+                    },
+                    {
+                        "key":  "qixian",
+                        "file":  "qixian.js",
+                        "name":  "栖弦Dev1.1.2蛊",
+                        "version":  "橘子·最后更新·2026-11-19",
+                        "hash":  "42c54cfcee9519e5"
+                    },
+                    {
+                        "key":  "fish",
+                        "file":  "fish.js",
+                        "name":  "fish_music",
+                        "version":  "1.10.0",
+                        "hash":  "a227c9a0cb749b08"
+                    },
+                    {
+                        "key":  "xinghai",
+                        "file":  "xinghai.js",
+                        "name":  "星海音乐源",
+                        "version":  "v3.2.23",
+                        "hash":  "32354bd9c539e15c"
+                    },
+                    {
+                        "key":  "jiexiang",
+                        "file":  "jiexiang.js",
+                        "name":  "杰翔聚合音源",
+                        "version":  "2.4.8",
+                        "hash":  "6aa9009ad153c7e0"
+                    }
+                ]
 }
