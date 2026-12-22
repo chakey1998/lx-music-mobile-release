@@ -34,5 +34,9 @@
         "key":  "jiexiang",
         "file":  "jiexiang.js",
         "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js"
+    },
+    {
+        "key":  "shiguang",
+        "file":  "shiguang.js"
     }
 ]
