@@ -1,74 +1,39 @@
 [
-  {
-    "key": "doubao",
-    "file": "doubao.js",
-    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/doubao/latest.js",
-    "anheName": "豆包定制[聚合音源]"
-  },
-  {
-    "key": "xinglan",
-    "file": "xinglan.js",
-    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js",
-    "anheName": "星澜聚合音源 (StellarWave)"
-  },
-  {
-    "key": "yuzhou",
-    "file": "yuzhou.js",
-    "anheName": "宇宙音源"
-  },
-  {
-    "key": "xingchen",
-    "file": "xingchen.js",
-    "anheName": "星尘音乐源"
-  },
-  {
-    "key": "qixian",
-    "file": "qixian.js",
-    "anheName": "栖弦Dev1.1.2蛊"
-  },
-  {
-    "key": "fish",
-    "file": "fish.js",
-    "upstream": "https://m-api.ceseet.me/script",
-    "anheName": "fish_music"
-  },
-  {
-    "key": "xinghai",
-    "file": "xinghai.js",
-    "anheName": "星海音乐源"
-  },
-  {
-    "key": "jiexiang",
-    "file": "jiexiang.js",
-    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js",
-    "anheName": "杰翔聚合音源"
-  },
-  {
-    "key": "shiguang",
-    "file": "shiguang.js",
-    "anheName": "拾光音源"
-  },
-  {
-    "key": "anni",
-    "file": "anni.js",
-    "anheName": "安妮独家音源 v7 洛雪版（QQ 修复）",
-    "anheAutoUpdate": true
-  },
-  {
-    "key": "molan",
-    "file": "molan.js",
-    "anheName": "墨澜聚合音源",
-    "anheAutoUpdate": true
-  },
-  {
-    "key": "xiaoq",
-    "file": "xiaoq.js",
-    "anheName": "小q",
-    "anheAutoUpdate": true
-  },
-  {
-    "key": "liuyuan",
-    "file": "liuyuan.js",
-    "upstream": "https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lx.plugin.js"
-  }
+    {
+        "key":  "fish",
+        "file":  "fish.js",
+        "upstream":  "https://m-api.ceseet.me/script",
+        "anheName":  "fish_music"
+    },
+    {
+        "key":  "jiexiang",
+        "file":  "jiexiang.js",
+        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js",
+        "anheName":  "杰翔聚合音源"
+    },
+    {
+        "key":  "yuzhou",
+        "file":  "yuzhou.js",
+        "anheName":  "宇宙音源"
+    },
+    {
+        "key":  "xingchen",
+        "file":  "xingchen.js",
+        "anheName":  "星尘音乐源"
+    },
+    {
+        "key":  "qixian",
+        "file":  "qixian.js",
+        "anheName":  "栖弦Dev1.1.2蛊"
+    },
+    {
+        "key":  "xinghai",
+        "file":  "xinghai.js",
+        "anheName":  "星海音乐源"
+    },
+    {
+        "key":  "shiguang",
+        "file":  "shiguang.js",
+        "anheName":  "拾光音源"
+    }
 ]
