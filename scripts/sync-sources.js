@@ -14,7 +14,14 @@ function isValidScript(text) {
   const trimmed = text.trim()
   if (!trimmed.startsWith('/*')) return false
   if (/^<!doctype|^<html/i.test(trimmed)) return false
-  return /^\/\*[\S\s]+?\*\//.test(trimmed) && (/@name\s+/i.test(trimmed) || trimmed.includes('EVENT_NAMES') || trimmed.includes('globalThis.lx'))
+  if (!(/^\/\*[\S\s]+?\*\//.test(trimmed) && (/@name\s+/i.test(trimmed) || trimmed.includes('EVENT_NAMES') || trimmed.includes('globalThis.lx')))) {
+    return false
+  }
+  if (/\beval\s*\(/.test(trimmed) || /\bnew\s+Function\b/.test(trimmed)) {
+    console.warn('SECURITY WARNING: Rejected script containing eval() or new Function')
+    return false
+  }
+  return true
 }
 
 function parseMeta(text) {
@@ -228,7 +235,7 @@ async function main() {
         console.log(`Matched anhe-player for ${item.key}: id=${anheMatch.id}, ver=${anheMatch.version}`)
         // Only add anhe-player as an auto-update candidate when the source has a fixed upstream
         // OR explicitly enables anheAutoUpdate; otherwise open a reminder Issue for review.
-        if (item.upstream || item.anheAutoUpdate) {
+        if (item.upstream || item.anheAutoUpdate || !localScript) {
           const cmpHint = localVer ? compareVersions(anheMatch.version, localVer) : 1
           if (cmpHint === 1 || !localScript) {
             candidates.push({ kind: 'anhe', url: anheUrl, hintedVersion: anheMatch.version || '', anheMatch })
@@ -243,7 +250,7 @@ async function main() {
 
     // For sources without a fixed direct link (e.g. yuzhou/xingchen/qixian/xinghai/shiguang),
     // notify via GitHub Issue if anhe-player has a newer or differently versioned release.
-    if (!item.upstream && !item.anheAutoUpdate && anheMatch) {
+    if (!item.upstream && !item.anheAutoUpdate && localScript && anheMatch) {
       const remoteVer = String(anheMatch.version || '').trim()
       const cmp = localVer ? compareVersions(remoteVer, localVer) : 1
       if (remoteVer && remoteVer !== localVer && (cmp === 1 || cmp === null)) {

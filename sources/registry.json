@@ -47,5 +47,28 @@
     "key": "shiguang",
     "file": "shiguang.js",
     "anheName": "拾光音源"
+  },
+  {
+    "key": "anni",
+    "file": "anni.js",
+    "anheName": "安妮独家音源 v7 洛雪版（QQ 修复）",
+    "anheAutoUpdate": true
+  },
+  {
+    "key": "molan",
+    "file": "molan.js",
+    "anheName": "墨澜聚合音源",
+    "anheAutoUpdate": true
+  },
+  {
+    "key": "xiaoq",
+    "file": "xiaoq.js",
+    "anheName": "小q",
+    "anheAutoUpdate": true
+  },
+  {
+    "key": "liuyuan",
+    "file": "liuyuan.js",
+    "upstream": "https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lx.plugin.js"
   }
 ]
