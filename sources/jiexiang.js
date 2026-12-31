@@ -1,11 +1,11 @@
 /*!
  * @name 杰翔聚合音源
- * @description 全平台支持flac，wy，qq，kg支持母带；kw 仅保留官方后端，且最高 320k mp3（官方无损档文件坏帧）；kg 无损档同样锁 320k mp3；2.4.4 起 kw/wy 直链自动走 https 并带后端熔断，弱网更稳
- * @version 2.4.8
+ * @description 全平台支持flac，wy，qq，kg支持母带；kw 仅保留官方后端，且最高 320k mp3（官方无损档文件坏帧）；kg 无损档同样锁 320k mp3；2.4.9 起 QQ 新增「QQ直链」后端（无 cookie 可出 FLAC）；2.4.4 起 kw/wy 直链自动走 https 并带后端熔断，弱网更稳
+ * @version 2.4.9
  * @author https://qm.qq.com/cgi-bin/qm/qr?k=dEBGYbmu1lIRp7bAgHFim0W1uDsYl9v5&jump_from=webapi&authKey=fmTG96MhfqDQ5KARA/OvnuWAigCAloClvYhtSiEQd0jQneXmGons54BwlAh1+bUi
  * @homepage https://github.com/baiji6/molanyinyueyuan
  * @license MIT
- * @update 2026-12-02
+ * @update 2026-12-16
  * @changelog
     1.修复wy音源
     2.新增QQ越权
@@ -56,6 +56,11 @@
       因此判定改回**严格**：曲名/歌手拆成多歌手列表后逐个 includes 比对，只要有任意一组
       对得上就采用，完全对不上就放弃咪咕兜底（宁可这次解析失败，也不给错版本）。
       同时修掉 2.4.5 里 `slice(0,4)` 把 `周杰伦/杨瑞代` 截成 `周杰伦杨` 的老问题。
+   13.【2.4.9】QQ 侧新增「QQ直链」后端并置于 TX_BACKENDS 首位：
+      2026-12-16 实测 10 首热门曲 9 首返回完整 FLAC 直链（24/16bit，24.8~52.8MB，Range 206 + fLaC 魔数，
+      单次取链 0.4~0.9s），无需 cookie；同日复测原有 QQ 池在无 cookie 下只落到「玉宁熙」0.92MB mp3 试听片段，
+      同窗口 QQ官方 / Huibq 报无数据 —— 该后端补齐了无 cookie 场景下的 QQ 无损能力。
+      仅新增后端，未改调度层。
  */
 
 
@@ -573,9 +578,29 @@ const getAnimemusic = async (amSource, songId, quality, musicInfo) => {
 // ==================== QQ音乐 后端接口列表（按优先级排列） ====================
 
 const TX_BACKENDS = [
-  // 优先级：① QQ官方(配 @tx_cookie 后走官方vkey，唯一能稳定出VIP整曲)；
-  // ② 玉宁熙/收集聚合/Huibq/animemusic 第三方代理(自带服务端vip令牌，可出整曲)；
-  // ③ tang(flac专用)；④ vkeys 放最后——它只回~1分钟试听片段，绝不允许抢跑遮挡上面的整曲源。
+  // 优先级：① QQ直链(2.4.9 新增，无 cookie 直出完整 FLAC，实测 9/10 首、0.9s 内)；
+  // ② QQ官方(配 @tx_cookie 后走官方vkey，唯一能稳定出VIP整曲)；
+  // ③ 玉宁熙/收集聚合/Huibq/animemusic 第三方代理(自带服务端vip令牌，可出整曲)；
+  // ④ tang(flac专用)；⑤ vkeys 放最后——它只回~1分钟试听片段，绝不允许抢跑遮挡上面的整曲源。
+  {
+    name: 'QQ直链',
+    fetch: async (songmid, quality) => {
+      // 2026-12-16 实测：返回 data[] 含 flac / m4a(HQ/MQ/LQ) 多档，取链 0.4~0.9s，无需 cookie
+      const res = await httpFetch('http://music.xn--q35am7h.site/?api=get_song_with_source&id=' + encodeURIComponent(songmid) + '&source=' + encodeURIComponent('QQ音乐'), {
+        method: 'GET', timeout: 6000,
+        headers: { 'User-Agent': 'Mozilla/5.0', Accept: 'application/json' },
+      })
+      const d = res.body
+      const list = d && Array.isArray(d.data) ? d.data : []
+      const pick = (pred) => { const f = list.find(pred); return f && typeof f.url === 'string' ? f.url : '' }
+      let url = ''
+      if (quality === '128k') url = pick(x => /LQ|标准/.test(x.ts || '')) || pick(x => String(x.type).toLowerCase() === 'm4a')
+      else if (quality === '320k') url = pick(x => /HQ|高品|MQ|普通/.test(x.ts || '') && String(x.type).toLowerCase() !== 'flac')
+      else url = pick(x => String(x.type).toLowerCase() === 'flac')
+      if (!/^https?:\/\//i.test(url)) throw new Error('QQ直链: 无 ' + quality + ' 直链')
+      return url
+    },
+  },
   {
     name: 'QQ官方',
     fetch: async (songmid, quality) => {

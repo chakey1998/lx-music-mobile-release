@@ -33,7 +33,7 @@
     {
         "key":  "jiexiang",
         "file":  "jiexiang.js",
-        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js"
+        "upstream":  "https://raw.githubusercontent.com/raclen/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E6%9D%B0%E7%BF%94%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%902.4.9.js"
     },
     {
         "key":  "shiguang",
