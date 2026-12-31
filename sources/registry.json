@@ -1,42 +1,51 @@
 [
-    {
-        "key":  "doubao",
-        "file":  "doubao.js",
-        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/doubao/latest.js"
-    },
-    {
-        "key":  "xinglan",
-        "file":  "xinglan.js",
-        "upstream":  "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js"
-    },
-    {
-        "key":  "yuzhou",
-        "file":  "yuzhou.js"
-    },
-    {
-        "key":  "xingchen",
-        "file":  "xingchen.js"
-    },
-    {
-        "key":  "qixian",
-        "file":  "qixian.js"
-    },
-    {
-        "key":  "fish",
-        "file":  "fish.js",
-        "upstream":  "https://m-api.ceseet.me/script"
-    },
-    {
-        "key":  "xinghai",
-        "file":  "xinghai.js"
-    },
-    {
-        "key":  "jiexiang",
-        "file":  "jiexiang.js",
-        "upstream":  "https://raw.githubusercontent.com/raclen/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E6%9D%B0%E7%BF%94%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%902.4.9.js"
-    },
-    {
-        "key":  "shiguang",
-        "file":  "shiguang.js"
-    }
+  {
+    "key": "doubao",
+    "file": "doubao.js",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/doubao/latest.js",
+    "anheName": "豆包定制[聚合音源]"
+  },
+  {
+    "key": "xinglan",
+    "file": "xinglan.js",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js",
+    "anheName": "星澜聚合音源 (StellarWave)"
+  },
+  {
+    "key": "yuzhou",
+    "file": "yuzhou.js",
+    "anheName": "宇宙音源"
+  },
+  {
+    "key": "xingchen",
+    "file": "xingchen.js",
+    "anheName": "星尘音乐源"
+  },
+  {
+    "key": "qixian",
+    "file": "qixian.js",
+    "anheName": "栖弦Dev1.1.2蛊"
+  },
+  {
+    "key": "fish",
+    "file": "fish.js",
+    "upstream": "https://m-api.ceseet.me/script",
+    "anheName": "fish_music"
+  },
+  {
+    "key": "xinghai",
+    "file": "xinghai.js",
+    "anheName": "星海音乐源"
+  },
+  {
+    "key": "jiexiang",
+    "file": "jiexiang.js",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/jiexiang/latest.js",
+    "anheName": "杰翔聚合音源"
+  },
+  {
+    "key": "shiguang",
+    "file": "shiguang.js",
+    "anheName": "拾光音源"
+  }
 ]
