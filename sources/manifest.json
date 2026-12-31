@@ -1,18 +1,18 @@
 {
   "sources": [
     {
-      "key": "doubao",
-      "file": "doubao.js",
-      "name": "豆包定制[聚合音源]",
-      "version": "11.11 接口满编版",
-      "hash": "c630fa29c6f7f1b7"
+      "key": "fish",
+      "file": "fish.js",
+      "name": "fish_music",
+      "version": "1.10.8",
+      "hash": "aa7c3116b96b6253"
     },
     {
-      "key": "xinglan",
-      "file": "xinglan.js",
-      "name": "星澜聚合音源 (StellarWave)",
-      "version": "v4.0.2",
-      "hash": "d186346cec8f813d"
+      "key": "jiexiang",
+      "file": "jiexiang.js",
+      "name": "杰翔聚合音源",
+      "version": "2.4.9",
+      "hash": "8e090a6a712d35f9"
     },
     {
       "key": "yuzhou",
@@ -36,13 +36,6 @@
       "hash": "42c54cfcee9519e5"
     },
     {
-      "key": "fish",
-      "file": "fish.js",
-      "name": "fish_music",
-      "version": "1.10.8",
-      "hash": "aa7c3116b96b6253"
-    },
-    {
       "key": "xinghai",
       "file": "xinghai.js",
       "name": "星海音乐源",
@@ -50,46 +43,11 @@
       "hash": "32354bd9c539e15c"
     },
     {
-      "key": "jiexiang",
-      "file": "jiexiang.js",
-      "name": "杰翔聚合音源",
-      "version": "2.4.9",
-      "hash": "8e090a6a712d35f9"
-    },
-    {
       "key": "shiguang",
       "file": "shiguang.js",
       "name": "拾光音源",
       "version": "春·谷雨",
       "hash": "5194dac38b66c2b5"
-    },
-    {
-      "key": "anni",
-      "file": "anni.js",
-      "name": "安妮独家音源 v7 洛雪版（QQ 修复）",
-      "version": "7.0.1",
-      "hash": "5618cfd2fadae256"
-    },
-    {
-      "key": "molan",
-      "file": "molan.js",
-      "name": "墨澜聚合音源",
-      "version": "2.5.0",
-      "hash": "40eb82fb06841c8a"
-    },
-    {
-      "key": "xiaoq",
-      "file": "xiaoq.js",
-      "name": "小q",
-      "version": "1.0.0",
-      "hash": "1795188483995f42"
-    },
-    {
-      "key": "liuyuan",
-      "file": "liuyuan.js",
-      "name": "六源合一",
-      "version": "1.7.6",
-      "hash": "b985f3b8b4331859"
     }
   ]
 }
