@@ -4,15 +4,15 @@
       "key": "fish",
       "file": "fish.js",
       "name": "fish_music",
-      "version": "1.10.11",
-      "hash": "3d601fb734479e25"
+      "version": "1.10.14",
+      "hash": "cecba509f0c3c0b8"
     },
     {
       "key": "jiexiang",
       "file": "jiexiang.js",
       "name": "杰翔聚合音源",
-      "version": "2.4.9",
-      "hash": "8e090a6a712d35f9"
+      "version": "2.5.0",
+      "hash": "9357f80ee5ed2a6c"
     },
     {
       "key": "yuzhou",
